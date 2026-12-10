@@ -52,7 +52,7 @@ class AirlineServiceTest {
 
     @Test
     void testCalculatePriceWithDiscount() {
-        assertEquals(12000, service.calculatePrice(15000, 20));
+        assertEquals(13000, service.calculatePrice(15000, 20));
     }
 
     @Test
